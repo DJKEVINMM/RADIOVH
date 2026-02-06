@@ -1,0 +1,891 @@
+@charset "UTF-8";
+
+@font-face {
+    font-family: 'Finder';
+    src: url('fonts/FinderRegular.woff2') format('woff2'),
+        url('fonts/FinderRegular.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+html, body {
+  position: relative;
+  height: 100%;
+  width: 100%;
+  background: url(../images/bg-1.jpg) no-repeat center #eaebef;
+  background-size: cover;
+  overflow-x: hidden;
+}
+
+body {
+  font-family: 'Finder', sans-serif;
+  font-size: 16px;
+  line-height: 1.25;
+  color: #FFF;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  height: 100vh;
+}
+
+.section {
+  padding: 100px 0;
+  position: relative;
+}
+
+.bg-cover {
+  -webkit-background-size: cover !important;
+  -moz-background-size: cover !important;
+  -o-background-size: cover !important;
+  background-size: cover !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+.h1, .h2, .h3, .h4, .h5, h1, h2, h3, h4, h5 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+img:hover, img:active, img:focus, a:hover, a:active, a:focus, button, *,
+.btn.active.focus, .btn.active:focus, .btn.focus, .btn:active.focus, .btn:active:focus, .btn:focus {
+  outline: 0;
+}
+
+img {
+  max-width: 100%;
+}
+
+a:hover, a:active, a:focus {
+  /* color: #e4b433; */
+}
+
+@media (min-width: 990px) {
+  .container, .container-lg, .container-md, .container-sm, .container-xl {
+      max-width: 1240px;
+  }
+}
+
+@media (min-width: 990px) and (max-width: 1050px) {
+  .container, .container-lg, .container-md, .container-sm, .container-xl {
+      max-width: 720px;
+  }
+}
+
+.t-h-o,
+.t2s {
+  -webkit-transition: all 0.2s ease-in-out;
+  -moz-transition: all 0.2s ease-in-out;
+  -o-transition: all 0.2s ease-in-out;
+  transition: all 0.2s ease-in-out;
+}
+
+.t-h-o:hover {
+  opacity: 0.8;
+  filter: alpha(opacity=80);
+}
+
+.no-padding {
+  padding: 0;
+}
+
+.relative {
+  position: relative;
+}
+
+table, table td {
+  width: 100%;
+  height: 100%;
+}
+
+.main-bg {
+  overflow: hidden;
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: 48px;
+  padding-left: 70px;
+  padding-right: 70px;
+}
+
+.main-bg .container-fluid {
+  max-width: 1500px;
+}
+
+.logo-bg-cont {
+    position: relative;
+}
+
+.logo-bg {
+    position: absolute;
+    left: -400px;
+    top: -400px;
+    z-index: 0;
+    width: 800px;
+    height: 800px;
+    margin-left: 83px;
+    margin-top: 64px;
+    background: radial-gradient(50% 50% at 50% 50%, #FFF3CE 0%, rgba(187, 132, 0, 0) 100%);
+}
+
+#header {
+    padding: 0;
+    overflow: hidden;
+    position: relative;
+    z-index: 3;
+    text-align: center;
+}
+
+#header .logo {
+    float: left;
+    margin-top: 40px;
+}
+
+#header .logo img {
+    width: 170px;
+    height: auto;
+}
+
+#header .logo-right {
+    float: right;
+    margin-right: 4%;
+}
+
+#header  .logo-concepcion, 
+#header .logo-loma {
+    padding: 30px 12px 0;
+    float: left;
+}
+
+#header .logo-concepcion img, 
+#header .logo-loma img {
+    width: 110px;
+}
+
+#header .text {
+    margin-left: 228px;
+    border: 4px dashed #FFFFFF;
+    padding: 42px;
+    text-align: center;
+}
+
+#header .text h2 {
+    font-size: 36px;
+    line-height: 44px;
+    text-transform: uppercase;
+    text-shadow: 1.5px 1.5px 0px #000000, 0.5px 0.5px 0px #000000, 1px 1px 0px #000000, 2px 2px 0px #000000;
+}
+
+.fir div {
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: absolute;
+  z-index: 1;
+}
+
+.fir .fir1 {
+  background-image: url(../images/bg-2.png);
+  width: 280px;
+  height: 308.17px;
+  right: 0;
+  top: 0;
+  z-index: 1;
+}
+
+#main {
+    position: relative;
+    padding-bottom: 60px;
+}
+
+#genPlayerElement {
+    width: 100%;
+    margin: 0 auto;
+    height: 0;
+    padding: 0 0 56.25% 0;
+    background-color: #000;
+    position: relative;
+}
+
+#genPlayerElement iframe {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.box-radio-cont {
+    margin: -48.5% auto 0;
+    position: relative;
+    z-index: 3;
+    text-align: center;
+}
+
+.box-radio {
+    padding: 32px;
+    background: rgba(230,52,62,.80);
+    border-radius: 64px;
+    box-shadow: 5px 10px 0 rgba(0, 0, 0, .4);
+    display: inline-block;
+    vertical-align: top;
+    cursor: pointer;
+    -webkit-transition: background-color 250ms linear;
+    -ms-transition: background-color 250ms linear;
+    transition: background-color 250ms linear;
+}
+
+.box-radio:hover {
+  background: rgba(230,52,62,.95)
+}
+
+.box-radio .br {
+    overflow: hidden;
+    height: 56px;
+}
+
+.box-radio .play-icon {
+    float: left;
+    position: relative;
+    z-index: 10;
+}
+
+.box-radio .play-icon + .play-icon {
+  margin-left: 28px;
+}
+
+.box-radio .play-icon .play,
+.box-radio .play-icon .pause {
+    float: left;
+    width: 56px;
+    height: 56px;
+    cursor: pointer;
+    border: 2px solid #FFF;
+    border-radius: 50%;
+}
+
+.box-radio .play-icon .play {
+    background: url(../images/icon-play.png) no-repeat center transparent;
+    background-size: cover;
+    display: block;
+}
+
+.box-radio .play-icon .pause {
+    background: url(../images/icon-pause.png) no-repeat center transparent;
+    background-size: cover;
+    display: none;
+}
+
+.play-icon.playing .play {
+    display: none;
+}
+
+.play-icon.playing .pause {
+    display: block;
+}
+
+.box-radio .play-text {
+  text-align: left;
+  font-size: 60px;
+  line-height: 1;
+  margin-left: 76px;
+  cursor: pointer;
+}
+
+.box-radio .source {
+  display: none;
+}
+
+#footer {
+  background: rgba(0, 0, 0, 0.075);
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  z-index: 4;
+  padding: 8px 0;
+}
+
+#footer .copy {
+  float: left;
+  text-transform: uppercase;
+  margin-top: 8px;
+  font-size: 16px;
+  line-height: 20px;
+  position: relative;
+  z-index: 3;
+}
+
+#footer .contact {
+    float: right;
+    position: relative;
+}
+
+#footer .contact h3 {
+    font-size: 14px;
+    line-height: 17px;
+    text-transform: uppercase;
+    /*text-shadow: 1.5px 1.5px 0px #000000, 0.5px 0.5px 0px #000000, 1px 1px 0px #000000, 2px 2px 0px #000000;*/
+    display: inline-block;
+}
+
+#footer .contact ul.rrss {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: inline-block;
+    margin-left: 20px;
+    position: relative;
+    z-index: 3;
+}
+
+#footer .contact ul.rrss li {
+    display: inline-block;
+}
+
+#footer .contact ul.rrss li + li {
+    margin-left: 14px;
+}
+
+#footer .contact ul.rrss li img {
+    width: 32px;
+    height: 32px;
+}
+
+.iframe-container {
+  position: relative;
+  padding-bottom: 56.25%;
+  height: 0;
+  background-color: #000;
+  z-index: 0;
+}
+
+.iframe-container:after {
+  content: "";
+  position: absolute;
+  /* left: -704px; */
+  left: -50%;
+  /* top: -431px; */
+  top: -90%;
+  /* width: 1844px; */
+  width: 200%;
+  height: 300%;
+  /* padding-top: 200%; */
+  background: radial-gradient(50% 50% at 50% 50%, #ECDF00 16.15%, #EBD100 31.77%, rgba(224, 166, 0, 0) 100%);
+  z-index: 0;
+}
+
+.iframe-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #000;
+  z-index: 1;
+}
+
+.tv-player #popufest,
+.tv-player #popufest .event {
+  margin-top: 0 !important;
+}
+
+.talentos-cont {
+  text-align: center;
+  margin-top: -290px;
+}
+
+.talentos {
+  display: inline-block;
+  position: relative;
+}
+
+.talentos img {
+  position: relative;
+  z-index: 3;
+}
+
+.talentos img.loma-text {
+    max-width: 550px;
+}
+
+.talentos img.personas {
+    width: 132%;
+    margin-left: -8%;
+    margin-top: -40px;
+    max-width: none;
+}
+
+.talentos img.cartel {
+  margin: -156px auto 0;
+  z-index: 4;
+  display: block;
+}
+
+@media (max-width: 1399px) {
+  .main-bg {
+      padding-left: 30px;
+      padding-right: 30px;
+  }
+
+  #header .logo {
+      margin-top: 40px;
+  }
+
+  #header .logo img {
+      width: 150px;
+  }
+
+  .talentos img.loma-text {
+      max-width: 530px;
+  }
+
+  .talentos-cont {
+      margin-top: -250px;
+  }
+
+  .talentos img.personas {
+      width: 132%;
+      margin-left: -8%;
+      margin-top: -36px;
+  }
+
+  .fir .fir1 {
+      width: 220px;
+    height: 242.14px;
+  }
+
+  .box-radio {
+      padding: 30px;
+      border-radius: 58px;
+  }
+
+  #header .logo-concepcion img, #header .logo-loma img {
+      width: 100px;
+  }
+
+  #header .logo-concepcion, #header .logo-loma {
+      padding: 30px 10px;
+      float: left;
+  }
+
+  #header .logo-right {
+      margin-right: 5%;
+  }
+}
+
+@media (min-width: 1051px) and (max-height: 722px) {
+  .talentos img.loma-text {
+      max-width: 450px;
+  }
+
+  .talentos-cont {
+      margin-top: -260px;
+  }
+
+  .box-radio {
+      padding: 24px;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+  
+}
+
+@media (max-width: 1199px) {
+  .main-bg {
+      padding-left: 20px;
+      padding-right: 20px;
+  }
+
+  #header .logo {
+      margin-top: 30px;
+  }
+
+  #header .logo img {
+      width: 130px;
+  }
+
+  .talentos-cont {
+      margin-top: -220px;
+  }
+
+  .talentos img.loma-text {
+      max-width: 460px;
+  }
+
+  .talentos img.personas {
+      margin-top: -30px;
+  }
+
+  .fir .fir1 {
+      width: 200px;
+      height: 220.13px;
+  }
+
+  .box-radio-cont {
+      margin: -46.5% auto 0;
+  }
+
+  .box-radio .play-text {
+      font-size: 48px;
+      margin-left: 72px;
+      margin-top: 8px;
+  }
+
+  #header .logo-concepcion img, #header .logo-loma img {
+      width: 80px;
+  }
+
+  #header .logo-concepcion, #header .logo-loma {
+      padding: 30px 8px 0;
+      float: left;
+  }
+}
+
+@media (max-width: 1050px) {
+
+  #header .text {
+    margin-left: 200px;
+    padding: 16px;
+  }
+
+  #header .text h2 {
+    font-size: 32px;
+    line-height: 36px;
+  }
+}
+
+@media (max-width: 991px) {
+  #header .logo img {
+      width: 120px;
+  }
+
+  .main-bg {
+      padding-left: 10px;
+      padding-right: 10px;
+  }
+
+  .talentos img.loma-text {
+      max-width: 400px;
+  }
+
+  .talentos-cont {
+      margin-top: -150px;
+  }
+
+  .talentos img.personas {
+      margin-top: -23px;
+  }
+
+  .box-radio {
+      padding: 20px;
+      border-radius: 48px;
+  }
+
+  .fir .fir1 {
+      width: 200px;
+      height: 220.12px;
+  }
+
+  .box-radio .play-text {
+      font-size: 42px;
+      margin-left: 70px;
+      margin-top: 10px;
+  }
+
+  #header .logo-concepcion, #header .logo-loma {
+      padding: 20px 8px 0;
+      float: left;
+  }
+
+  #header .logo-concepcion img, #header .logo-loma img {
+      width: 70px;
+  }
+}
+
+.logo-footer {
+  display: inline-block;
+  width: 54px;
+  margin: -20px 0 -10px 24px;
+}
+
+img.logo-footer.logo-footer-loma {
+    margin-left: 0;
+}
+
+.logo-footer {
+  display: none;
+}
+
+@media (min-width: 768px) {
+  .logo-footer {
+    /* display: none; */
+  }
+
+  #footer {
+    overflow: hidden;
+  }
+}
+
+@media (max-width: 767px) {
+
+  .logo img {
+      width: 100px;
+  }
+
+  .main-bg {
+      padding: 0 5px 75px;
+  }
+
+  #header .logo {
+      margin-top: 24px;
+  }
+
+  #header .logo,
+  #header .logo-right {
+    float: none;
+  }
+
+  #header .logo-right {
+    margin-top: -36px;
+    margin-right: 0;
+  }
+
+  #header .logo-concepcion {
+    float: left;
+    padding: 0;
+  }
+
+  #header .logo-loma {
+    float: right;
+    padding: 0;
+  }
+
+  .fir .fir1 {
+      width: 160px;
+      height: 176.09px;
+  }
+
+  .talentos-cont {
+      margin-top: -90px;
+  }
+
+  .talentos img.loma-text {
+      max-width: 300px;
+  }
+
+  .talentos img.personas {
+      margin-top: -15px;
+  }
+
+  .box-radio {
+      padding: 16px;
+      border-radius: 44px;
+  }
+
+  .box-radio .play-icon .play, .box-radio .play-icon .pause {
+      width: 50px;
+      height: 50px;
+  }
+
+  .box-radio .br {
+      overflow: hidden;
+      height: 50px;
+  }
+
+  .box-radio .play-text {
+      font-size: 40px;
+      margin-left: 66px;
+      margin-top: 8px;
+  }
+
+  .box-radio-cont {
+      margin: -44% auto 0;
+  }
+
+  .talentos img.cartel {
+    max-width: 300px;
+    margin-top: -102px;
+  }
+
+  .logo-bg {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    padding-top: 100%;
+    height: 0;
+    margin-left: 0;
+    margin-top: -40%;
+  }
+
+  .logo-bg-cont {
+    position: initial;
+    max-width: none;
+  }
+
+  #header .text {
+    margin-left: 0;
+    padding: 20px;
+    margin-top: 20px;
+    border-width: 3px;
+    margin: 20px 8% 0;
+  }
+
+  #header .text h2 {
+    font-size: 30px;
+    line-height: 34px;
+    /* font-size: 24px; */
+    /* line-height: 29px; */
+  }
+
+  .box-radio .play-icon + .play-icon {
+    margin-left: 22px;
+  }
+
+  #footer {
+    padding: 0;
+  }
+
+  #footer > .container {
+    max-width: none;
+    padding: 0;
+  }
+
+  #footer .contact {
+    float: none;
+    text-align: center;
+    padding: 8px;
+  }
+
+  #footer .contact ul.rrss li img {
+    width: 24px;
+    height: 24px;
+  }
+
+  #footer .contact h3 {
+    margin-right: 18px;
+    font-size: 12px;
+    line-height: 15px;
+  }
+
+  #footer .contact ul.rrss {
+    margin-left: 0;
+  }
+
+  #footer .contact ul.rrss li + li {
+    margin-left: 14px;
+  }
+
+  #footer .copy {
+    float: none;
+    margin-top: 0;
+    padding: 10px 15px 8px;
+    background-color: rgba(0, 0, 0, .075);
+    text-align: center;
+    font-size: 14px;
+    line-height: 17px;
+  }
+
+  #header .logo-concepcion img, #header .logo-loma img {
+      width: 100px;
+  }
+}
+
+@media (max-width: 599px) {
+  #header .logo img {
+      width: 110px;
+  }
+
+  .fir .fir1 {
+      width: 140px;
+      height: 154.08px;
+  }
+
+  .talentos-cont {
+      margin-top: 0px;
+  }
+
+  .talentos img.loma-text {
+      max-width: 260px;
+  }
+
+  .talentos img.personas {
+      margin-top: -10px;
+      width: 151%;
+      margin-left: -18%;
+  }
+
+  .box-radio {
+      padding: 12px;
+      border-radius: 37px;
+  }
+
+  .box-radio .play-text {
+      font-size: 36px;
+      margin-left: 60px;
+      margin-top: 10px;
+  }
+
+  #header .logo-concepcion img, #header .logo-loma img {
+      width: 90px;
+      margin-top: -20px;
+  }
+
+  .talentos-cont {
+      margin-top: -70px;
+  }
+}
+
+@media (max-width: 549px) {
+  .talentos-cont {
+      margin-top: -50px;
+  }
+}
+
+@media (max-width: 399px) {
+  #footer .contact h3 {
+    margin-right: 8px;
+  }
+
+  #footer .contact ul.rrss li + li {
+    margin-left: 8px;
+  }
+
+  .logo-footer {
+    margin: -20px 0 -10px 16px;
+  }
+
+  #header .logo-concepcion img, #header .logo-loma img {
+      width: 80px;
+  }
+
+  .talentos-cont {
+      margin-top: -16px;
+  }
+}
+
+@media (max-width: 349px) {
+  #header .text {
+    margin: 20px 5% 0;
+  }
+
+  .box-radio .play-icon + .play-icon {
+    margin-left: 16px;
+  }
+
+  #footer .contact h3 {
+    margin-right: 12px;
+  }
+
+  #footer .contact ul.rrss li + li {
+    margin-left: 10px;
+  }
+
+  .logo-footer {
+    width: 36px;
+    margin: -8px 0 -10px 16px;
+  }
+}
